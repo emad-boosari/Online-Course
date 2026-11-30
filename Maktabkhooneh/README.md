@@ -32,8 +32,8 @@
 
 در صورت نیاز به کد تخفیف، می‌توانید درخواست خود را به آدرس ایمیل زیر ارسال کنید:
 
-📧 [emad.boosari@gmail.com](mailto:emad.boosari@gmail.com)
-📸  Instagram [https://www.instagram.com/qgorithm/](https://www.instagram.com/qgorithm/) 
+- 📧 [emad.boosari@gmail.com](mailto:emad.boosari@gmail.com)
+- 📸  Instagram [https://www.instagram.com/qgorithm/](https://www.instagram.com/qgorithm/) 
 
 
 لطفاً در ایمیل خود میزان تخفیف مورد نیاز را نیز ذکر نمایید. در بسیاری از موارد امکان ارائه تخفیف تا سقف ۷۰٪ وجود دارد. 
